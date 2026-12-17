@@ -7,7 +7,7 @@
 
 ### 💻 Developer | 🔐 Cybersecurity Enthusiast | 🚀 Tech Explorer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=65D9FF&center=true&vCenter=true&width=500&lines=B.Tech+CSE+Student;Learning+Python+%26+Java;Exploring+Ethical+Hacking;Interested+in+Cybersecurity;Building+My+Tech+Journey" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=65D9FF&center=true&vCenter=true&width=500&lines=B.Tech+AIML+Student;Learning+Python+%26+Java;Exploring+Ethical+Hacking;Interested+in+Cybersecurity;Building+My+Tech+Journey" />
 
 </div>
 
